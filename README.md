@@ -39,6 +39,7 @@ My Leetcode solved problems
 | [0682-baseball-game](https://github.com/arpitkumar0284-ship-it/LEETCODE-DSA-PROBLEMS/tree/master/0682-baseball-game) |
 | [0766-toeplitz-matrix](https://github.com/arpitkumar0284-ship-it/LEETCODE-DSA-PROBLEMS/tree/master/0766-toeplitz-matrix) |
 | [0888-fair-candy-swap](https://github.com/arpitkumar0284-ship-it/LEETCODE-DSA-PROBLEMS/tree/master/0888-fair-candy-swap) |
+| [0941-valid-mountain-array](https://github.com/arpitkumar0284-ship-it/LEETCODE-DSA-PROBLEMS/tree/master/0941-valid-mountain-array) |
 | [1046-last-stone-weight](https://github.com/arpitkumar0284-ship-it/LEETCODE-DSA-PROBLEMS/tree/master/1046-last-stone-weight) |
 | [1207-unique-number-of-occurrences](https://github.com/arpitkumar0284-ship-it/LEETCODE-DSA-PROBLEMS/tree/master/1207-unique-number-of-occurrences) |
 | [1313-decompress-run-length-encoded-list](https://github.com/arpitkumar0284-ship-it/LEETCODE-DSA-PROBLEMS/tree/master/1313-decompress-run-length-encoded-list) |
