@@ -153,6 +153,7 @@ My Leetcode solved problems
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/arpitkumar0284-ship-it/LEETCODE-DSA-PROBLEMS/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/arpitkumar0284-ship-it/LEETCODE-DSA-PROBLEMS/tree/master/0349-intersection-of-two-arrays) |
 | [0475-heaters](https://github.com/arpitkumar0284-ship-it/LEETCODE-DSA-PROBLEMS/tree/master/0475-heaters) |
 | [0888-fair-candy-swap](https://github.com/arpitkumar0284-ship-it/LEETCODE-DSA-PROBLEMS/tree/master/0888-fair-candy-swap) |
@@ -347,4 +348,8 @@ My Leetcode solved problems
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/arpitkumar0284-ship-it/LEETCODE-DSA-PROBLEMS/tree/master/0014-longest-common-prefix) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/arpitkumar0284-ship-it/LEETCODE-DSA-PROBLEMS/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
